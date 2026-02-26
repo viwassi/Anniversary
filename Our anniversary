@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Pour ma Chérie ❤️</title>
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #ffd1dc, #fff0f5);
+  color: #4b2e2e;
+}
+
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  background: rgba(255,255,255,0.92);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+  text-align: center;
+  color: #b03060;
+  margin-bottom: 30px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.signature {
+  text-align: right;
+  font-weight: bold;
+  color: #b03060;
+  margin-top: 30px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Ma vie et ma future femme</h1>
+
+<p>Il y a presque trois ans aujourd’hui, quand je t’ai rencontrée, je ne savais absolument pas à quel point tu allais devenir la meilleure chose qui puisse arriver dans ma vie. À ce moment-là, tu étais déjà spéciale… mais je n’imaginais pas encore l’immensité de la place que tu prendrais dans mon cœur.</p>
+
+<p>Deux ans plus tard, j’ai trouvé le courage de te dire que je t’aimais. Je pensais, avec espoir, qu’un jour peut-être tu m’aimerais autant que moi je t’aimais déjà. Mais même sans certitude, je n’ai jamais abandonné, parce que quelque chose en moi savait que ce que nous avions valait la peine d’être protégé et poursuivi.</p>
+
+<p>Et aujourd’hui, cela fait un an que tu as accepté de devenir ma partenaire pour toujours. Un an d’une aventure remplie de moments inoubliables… avec des hauts magnifiques et des bas parfois difficiles. Pourtant, malgré tout, nous sommes restés ensemble. Nous avons grandi côte à côte, nous nous sommes construits, et surtout nous avons appris à nous aimer avec nos qualités mais aussi avec nos défauts.</p>
+
+<p>Au fil de ces moments, j’ai réellement compris une chose essentielle : tu es la seule dont j’ai besoin. Tu es la pièce manquante à ma vie, celle qui a apporté de la couleur à mon monde quand tout semblait en noir et blanc.</p>
+
+<p>Quand j’étais plus jeune, je me disais que le jour où je serais prêt pour le mariage, avec de l’argent et une vie stable, je ferais semblant d’être un homme pauvre, un homme dont la vie s’écroule… pour voir qui resterait à mes côtés. Parce que dans mon esprit, seule celle qui resterait dans ces moments-là serait vraiment la femme de ma vie.</p>
+
+<p>Mais tu sais quoi, Chérie ? Je n’ai même pas eu besoin de jouer ce rôle… parce que la vie elle-même s’en est chargée. J’ai perdu mon travail, j’ai traversé des périodes compliquées, et beaucoup de choses ne se sont pas passées comme prévu. Et c’est précisément à ce moment-là que tu es restée. Mieux encore, tu es restée plus forte que jamais. Tu m’as soutenu, encouragé, aimé d’un amour sincère, et tu m’as offert ton épaule lorsque j’en avais le plus besoin.</p>
+
+<p>Pour moi, cela a été la plus grande preuve d’amour que je pouvais recevoir. Une preuve réelle, concrète, profonde… celle d’une femme qui ne reste pas seulement dans les bons moments, mais surtout dans les tempêtes.</p>
+
+<p>Aujourd’hui marque la première année officielle de cette magnifique aventure. Une aventure que je souhaite célébrer chaque année, encore et encore, jusqu’au jour où je ne pourrai même plus compter les années que nous aurons passées ensemble.</p>
+
+<p>Merci infiniment d’être ma moitié, ma paix, et mon bonheur. Je suis l’homme le plus chanceux du monde parce que je t’ai dans ma vie.</p>
+
+<p>Joyeux anniversaire mon amour. Je t’aime profondément ❤️</p>
+
+<div class="signature">— Ton homme qui t’aime pour toujours</div>
+</div>
+</body>
+</html>
